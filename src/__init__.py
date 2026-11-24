@@ -1,0 +1,1 @@
+"""Multipart logistics example package."""
